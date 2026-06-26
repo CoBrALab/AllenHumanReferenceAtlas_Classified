@@ -1,0 +1,25 @@
+# --- downloaded inputs (fetched by generate_all.sh) ---
+voxel_count.csv
+annotation_full.nii.gz
+mni_icbm152_t1_tal_nlin_sym_09b_hires.nii.gz
+mni_icbm152_t1_tal_nlin_sym_09b_hires_synthstrip_mask.nii.gz
+
+# --- generated label volumes & priors (all NIfTI here is generated/downloaded) ---
+*.nii.gz
+
+# --- generated lookup tables ---
+*.lut
+
+# --- generated coarse-scheme maps (map.csv is source, kept) ---
+map_4class.csv
+map_3class.csv
+map_cbmerge.csv
+
+# --- python env / caches ---
+.venv/
+__pycache__/
+*.pyc
+
+# --- scratch / partial downloads ---
+*.part
+test*.nii.gz

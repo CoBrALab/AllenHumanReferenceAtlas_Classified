@@ -1,0 +1,10 @@
+value,shortName,description
+0,background,unlabelled voxels
+1,cerebrospinalFluid,cerebrospinal fluid excluding the ventricles (outside brain)
+2,grayMatter,gray matter tissue
+3,whiteMatter,white matter tissue
+4,ventricle,ventricles (CSF inside the brain)
+5,cerebellarGrayMatter,gray matter tissue in the cerebellum
+6,cerebellarWhiteMatter,white matter tissue in the cerebellum
+7,brainStem,brain stem
+8,deepGrayMatter,deep gray matter
